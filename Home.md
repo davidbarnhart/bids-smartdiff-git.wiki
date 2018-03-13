@@ -1,0 +1,1 @@
+"Smart Diff" is an xml processing tool that makes it easier to compare source code files within the Microsoft BI stack. It was originally written and is available as part of the [BI Developer Extensions](https://github.com/bideveloperextensions) project. This project extends the Smart Diff functionality to git.
